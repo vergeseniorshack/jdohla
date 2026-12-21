@@ -1,0 +1,24 @@
+﻿name: Reporte de error / Bug Report
+description: Reporta un fallo en el motor, reglas, catálogo, hub o CLI
+title: "[bug]: "
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Descripción del problema / Description
+      description: ¿Qué ocurrió y qué esperabas que pasara?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Pasos para reproducir / Steps to reproduce
+      description: Comandos, código o secuencia de acciones para replicarlo.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Entorno (SO, Python, versión del repo) / Environment
+      placeholder: "Windows 11 / Python 3.13.1 / v0.8.0-alpha"

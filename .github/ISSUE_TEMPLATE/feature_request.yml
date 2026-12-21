@@ -1,0 +1,17 @@
+﻿name: Nueva función o Plugin de TCG / Feature or TCG Plugin
+description: Propón un nuevo plugin de TCG, regla, efecto o mejora para el hub/catálogo
+title: "[feat]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Propuesta / Proposal
+      description: Describe la función, mecánica o plugin de TCG que quieres proponer.
+    validations:
+      required: true
+  - type: textarea
+    id: design
+    attributes:
+      label: Integración con la arquitectura / Architecture fit
+      description: ¿Cómo se conecta con GameEngine, TCGPlugin, eventos, catálogo, hub o pytest?

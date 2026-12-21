@@ -1,0 +1,47 @@
+MIT License (Modified — Prior Written Authorization Required for Commercial Use)
+
+Copyright (c) 2026 Douglas López Fernández and contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software, architecture, prompts, configurations, and associated
+documentation files (the "Software"), to view, use, copy, modify, merge,
+publish, and distribute the Software for non-commercial, personal,
+educational, and open-source collaborative purposes on GitHub, subject to
+the following conditions:
+
+1. Attribution & Copyright Notice:
+The above copyright notice, this permission notice, and the identity of
+Douglas López Fernández as creator and rights holder of the project shall be
+included in all copies or substantial portions of the Software.
+
+2. Intellectual Property & Contributors:
+All original intellectual property rights in the project architecture, design,
+branding, and codebase remain with Douglas López Fernández, except where
+third-party libraries or external datasets/assets are governed by their own
+respective licenses and terms. By submitting contributions (such as pull
+requests, issues, patches, or suggestions) to this repository, contributors
+agree that their contributions are provided under the terms of this license
+and may be incorporated into the project.
+
+3. Commercial Use Restriction:
+COMMERCIAL USE, SALE, SUBLICENSING, PAID SAAS/HOSTING, OR MONETIZATION OF
+THE SOFTWARE, IN WHOLE OR IN PART, IS STRICTLY PROHIBITED WITHOUT THE PRIOR,
+EXPRESS, AND WRITTEN AUTHORIZATION OF DOUGLAS LÓPEZ FERNÁNDEZ. Keeping this
+repository public on GitHub does not grant any implied commercial license or
+right to sell the Software or commercialize derivative products built upon it
+as a proprietary commercial offering without permission.
+
+4. Enforcement & Reservation of Rights:
+Any unauthorized commercial exploitation, redistribution for sale, or
+infringement of intellectual property rights outside the permissions granted
+above exceeds the scope of this license and may result in termination of
+rights and legal action in accordance with applicable copyright and
+intellectual property laws.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
